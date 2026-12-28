@@ -1,0 +1,32 @@
+{
+  "name": "world-cup-2026-intelligence",
+  "version": "0.1.0",
+  "private": true,
+  "description": "World Cup 2026 Intelligence & Visual Match Simulator monorepo",
+  "packageManager": "pnpm@11.13.0",
+  "engines": {
+    "node": "24.x",
+    "pnpm": ">=11.13.0"
+  },
+  "scripts": {
+    "dev": "turbo dev",
+    "dev:web": "pnpm --filter @world-cup/web dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "test": "turbo test",
+    "test:coverage": "turbo test:coverage",
+    "test:e2e": "pnpm --filter @world-cup/web test:e2e",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test && pnpm build"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.2.10",
+    "prettier": "^3.8.1",
+    "prettier-plugin-tailwindcss": "^0.7.2",
+    "turbo": "^2.8.17",
+    "typescript": "6.0.2"
+  }
+}

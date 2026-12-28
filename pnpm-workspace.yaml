@@ -1,0 +1,22 @@
+packages:
+  - "apps/web"
+  - "packages/*"
+
+autoInstallPeers: true
+preferWorkspacePackages: true
+strictPeerDependencies: true
+# CI and bootstrap perform an explicit frozen install; scripts must never mutate deps.
+verifyDepsBeforeRun: false
+
+# Tolerate slow package registries without relaxing integrity verification.
+fetchRetries: 5
+fetchRetryFactor: 2
+fetchRetryMinTimeout: 10000
+fetchRetryMaxTimeout: 120000
+fetchTimeout: 300000
+
+allowBuilds:
+  "@tailwindcss/oxide": true
+  esbuild: true
+  sharp: true
+  unrs-resolver: true

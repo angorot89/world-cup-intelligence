@@ -1,0 +1,9 @@
+.git
+.next
+.turbo
+node_modules
+coverage
+playwright-report
+test-results
+pnpm-lock.yaml
+apps/api/alembic/versions/*.py

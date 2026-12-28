@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "base-nova",
+  "rsc": true,
+  "tsx": true,
+  "tailwind": {
+    "config": "",
+    "css": "src/styles/globals.css",
+    "baseColor": "neutral",
+    "cssVariables": true
+  },
+  "iconLibrary": "lucide",
+  "aliases": {
+    "components": "@world-cup/ui/components",
+    "utils": "@world-cup/ui/lib/utils",
+    "hooks": "@world-cup/ui/hooks",
+    "lib": "@world-cup/ui/lib",
+    "ui": "@world-cup/ui/components"
+  }
+}
